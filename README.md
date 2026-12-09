@@ -33,9 +33,9 @@
 ## 💻 Projets personnels
 
 ### Applications, web et bases de données 
-- [UmaMC V1](https://github.com/kadthelad/umaMC_V1) : Application exploitant une base de données ![Godot](https://img.shields.io/badge/Godot-478CBF?style=flat&logo=godotengine&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
-- [UmaMC V2](https://github.com/kadthelad/umaMC_V2) : Version site web ![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat&logo=astro&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
-- [NiceN.App](https://github.com/kadthelad/NiceN.App) : Bot Discord ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
+- [UmaMC V1](https://github.com/kadthelad/umaMC_V1) : *Application exploitant une base de données* ![Godot](https://img.shields.io/badge/Godot-478CBF?style=flat&logo=godotengine&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
+- [UmaMC V2](https://github.com/kadthelad/umaMC_V2) : *Version site web* ![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat&logo=astro&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
+- [NiceN.App](https://github.com/kadthelad/NiceN.App) : *Bot Discord* ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
 
 ### Jeux vidéo (Godot / GDScript)
 - [Jeu de course infini](https://github.com/kadthelad/jeu_de_course_infinie) : *Course générée procéduralement et infinie.* ![Godot](https://img.shields.io/badge/Godot-478CBF?style=flat&logo=godotengine&logoColor=white)
