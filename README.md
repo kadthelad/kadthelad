@@ -1,7 +1,7 @@
 # Kadir EKICI 👋
 
-Étudiant en **BUT Informatique** à l'IUT Robert Schuman (Illkirch).
-🔎 **À la recherche d'un stage de 50 jours (ou plus) à partir d'avril 2027**, en développement ou dans tout domaine du développement informatique.
+Étudiant en **BUT Informatique** (développement d'applications) à l'IUT Robert Schuman (Illkirch).
+🔎 **À la recherche d'un stage de 50 jours (ou plus) dans la période entre le 19 avril et le 30 juin 2027**, dans tout domaine du développement informatique.
 
 📫 kadirekici1268@gmail.com
 
